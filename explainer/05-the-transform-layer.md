@@ -1,6 +1,6 @@
 # 05 — The transform layer
 
-dbt on DuckDB, in `dbt/`. **11 models, 53 tests**, all passing.
+dbt on DuckDB, in `dbt/`. **11 models, 41 tests**, all passing.
 
 ```bash
 cd dbt && dbt build --profiles-dir .
@@ -100,9 +100,12 @@ before the models were written.
 
 ## The tests
 
-53 total: dbt's generic tests (`unique`, `not_null`, `accepted_values`,
+41 total: 37 of dbt's generic tests (`unique`, `not_null`, `accepted_values`,
 `relationships`) plus **4 singular tests** that are the actual deploy gate. Those
 get their own file — [06 — The deploy gate](06-the-deploy-gate.md).
+
+`dbt build` ends with `PASS=53`. That figure is every node it built: the 11
+models and the 1 seed as well as the 41 tests.
 
 ## Two targets, on purpose
 

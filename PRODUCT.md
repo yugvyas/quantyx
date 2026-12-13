@@ -90,7 +90,7 @@ All real, all reproducible, all live in the repository:
 - 406 India-located postings; 87 with advertised pay; ~101 distinct skills
   tagged via a hand-written regex dictionary of ~110 patterns.
 - A real commit history in which the pipeline commits its own data daily.
-- 126 passing tests, 53 dbt tests, and `scripts/verify_drift_detection.sh`,
+- 126 passing tests, 41 dbt tests, and `scripts/verify_drift_detection.sh`,
   which corrupts the sample dataset in CI to prove the deploy gate fires.
 
 There are no customers, no testimonials, no benchmarks and no pricing. None may

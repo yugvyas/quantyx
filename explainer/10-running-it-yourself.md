@@ -30,7 +30,7 @@ Free at [developer.adzuna.com](https://developer.adzuna.com).
 python -m pipeline.run --dry-run --limit 5   # fetch, write nothing
 python -m pipeline.run                       # real run, writes partitions
 
-cd dbt && dbt build --profiles-dir .         # transform + 53 tests
+cd dbt && dbt build --profiles-dir .         # transform + 41 tests
 cd .. && python -m pipeline.stats            # regenerate the README block
 
 cd dashboard && npm install

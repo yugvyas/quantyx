@@ -85,7 +85,7 @@ analysis** that a daily snapshot cannot, at a fraction of the storage.
 
 ### The deploy gate
 
-`dbt build` runs 53 tests. Four are tripwires for the failure mode that
+`dbt build` runs 41 tests. Four are tripwires for the failure mode that
 actually matters — a source breaking *quietly*:
 
 | Test | Catches |
