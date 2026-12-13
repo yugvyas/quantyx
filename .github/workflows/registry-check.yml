@@ -37,6 +37,11 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          # The label must exist or `gh issue create` fails and no alert is
+          # ever opened (this broke silently from Aug–Dec 2026).
+          gh label create registry --color D93F0B \
+            --description "Dead ATS boards found by the weekly registry check" \
+            2>/dev/null || true
           gh issue create \
             --title "Registry health: ${{ steps.validate.outputs.dead }} dead board(s)" \
             --label registry \

@@ -5,7 +5,6 @@ Atlan,ashby,atlan,IN
 Baseten,ashby,baseten,US
 ClickHouse,ashby,clickhouse,US
 Composio,ashby,composio,IN
-Cursor,ashby,cursor,US
 ElevenLabs,ashby,elevenlabs,GB
 Harvey,ashby,harvey,US
 LangChain,ashby,langchain,US
@@ -58,9 +57,7 @@ Monzo,greenhouse,monzo,GB
 Netskope,greenhouse,netskope,US
 Observe.AI,greenhouse,observeai,IN
 Okta,greenhouse,okta,US
-PhonePe,greenhouse,phonepe,IN
 Pinterest,greenhouse,pinterest,US
-Postman,greenhouse,postman,IN
 Reddit,greenhouse,reddit,US
 Robinhood,greenhouse,robinhood,US
 Roblox,greenhouse,roblox,US
@@ -72,7 +69,7 @@ Stripe,greenhouse,stripe,US
 Twilio,greenhouse,twilio,US
 Twitch,greenhouse,twitch,US
 Zscaler,greenhouse,zscaler,US
-Anyscale,lever,anyscale,US
+Anyscale,ashby,anyscale,US
 Meesho,lever,meesho,IN
 MindTickle,lever,mindtickle,IN
 Palantir,lever,palantir,US
