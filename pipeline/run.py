@@ -26,13 +26,15 @@ from pipeline.sources import (
     FetchResult,
     GreenhouseSource,
     LeverSource,
+    SmartRecruitersSource,
     SourceAdapter,
     build_client,
 )
 
 log = logging.getLogger("pipeline.run")
 
-ALL_SOURCES = ("adzuna", "greenhouse", "lever", "ashby")
+ATS_SOURCES = ("greenhouse", "lever", "ashby", "smartrecruiters")
+ALL_SOURCES = ("adzuna", *ATS_SOURCES)
 
 
 def build_sources(
@@ -40,7 +42,7 @@ def build_sources(
 ) -> list[SourceAdapter]:
     """Instantiate the requested adapters, wiring ATS ones to the registry."""
     registry = load_registry()
-    if not registry and any(n in names for n in ("greenhouse", "lever", "ashby")):
+    if not registry and any(n in names for n in ATS_SOURCES):
         log.warning("company registry is empty — ATS sources will return nothing")
 
     def companies(ats: str):
@@ -52,6 +54,9 @@ def build_sources(
         "greenhouse": lambda: GreenhouseSource(companies("greenhouse"), concurrency),
         "lever": lambda: LeverSource(companies("lever"), concurrency),
         "ashby": lambda: AshbySource(companies("ashby"), concurrency),
+        "smartrecruiters": lambda: SmartRecruitersSource(
+            companies("smartrecruiters"), concurrency
+        ),
     }
     return [builders[name]() for name in names if name in builders]
 

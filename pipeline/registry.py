@@ -14,7 +14,7 @@ from pathlib import Path
 
 REGISTRY_PATH = Path(__file__).resolve().parent.parent / "registry" / "companies.csv"
 
-VALID_ATS = frozenset({"greenhouse", "lever", "ashby"})
+VALID_ATS = frozenset({"greenhouse", "lever", "ashby", "smartrecruiters"})
 
 
 @dataclass(frozen=True)
