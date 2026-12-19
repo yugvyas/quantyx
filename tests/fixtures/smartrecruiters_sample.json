@@ -1,0 +1,249 @@
+{
+  "list": {
+    "offset": 0,
+    "limit": 100,
+    "totalFound": 180,
+    "content": [
+      {
+        "id": "1000000000003993",
+        "name": "Data Scientist (3-5 years)",
+        "uuid": "4436c778-e800-43a8-859b-5956ee47f774",
+        "jobAdId": "a5286961-6146-4976-8509-7094a8dc3d7e",
+        "defaultJobAd": true,
+        "refNumber": "REF70E",
+        "company": {
+          "identifier": "PHONEPELIMITED",
+          "name": "PHONEPE LIMITED"
+        },
+        "releasedDate": "2026-10-13T05:23:46.022Z",
+        "location": {
+          "city": "Bengaluru",
+          "region": "Karnataka",
+          "country": "in",
+          "address": "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103",
+          "postalCode": "560103",
+          "remote": false,
+          "hybrid": false,
+          "fullLocation": "Bengaluru, Karnataka, India"
+        },
+        "industry": {
+          "id": "computer_software",
+          "label": "Computer Software"
+        },
+        "department": {},
+        "function": {
+          "id": "information_technology",
+          "label": "Information Technology"
+        },
+        "typeOfEmployment": {
+          "id": "permanent",
+          "label": "Full-time"
+        },
+        "experienceLevel": {
+          "id": "associate",
+          "label": "Associate"
+        },
+        "customField": [
+          {
+            "fieldId": "6a7d92cd2e46562183ed41eb",
+            "fieldLabel": "Department Name",
+            "valueId": "15328474",
+            "valueLabel": "Analytics"
+          },
+          {
+            "fieldId": "6a4b901006502ff21e0f612d",
+            "fieldLabel": "Brands",
+            "valueId": "default",
+            "valueLabel": "PHONEPE LIMITED"
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "in",
+            "valueLabel": "India"
+          },
+          {
+            "fieldId": "6a91428cf05cac6e4f43f174",
+            "fieldLabel": "Candidate Type",
+            "valueId": "e534f55a-4595-4188-a556-65d69d4b8931",
+            "valueLabel": "External"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/PHONEPELIMITED/postings/1000000000003993",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      },
+      {
+        "id": "1000000000008540",
+        "name": "Senior Manager, Consumer Payments Compliance",
+        "uuid": "976fea0f-ac32-4e05-9e14-08187f7704ba",
+        "jobAdId": "da019ccb-88d9-4b64-be72-520602a3ffe5",
+        "defaultJobAd": true,
+        "refNumber": "REF1118J",
+        "company": {
+          "identifier": "PHONEPELIMITED",
+          "name": "PHONEPE LIMITED"
+        },
+        "releasedDate": "2026-12-11T09:00:35.022Z",
+        "location": {
+          "city": "Bengaluru",
+          "region": "Karnataka",
+          "country": "in",
+          "address": "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103",
+          "postalCode": "560103",
+          "remote": false,
+          "hybrid": false,
+          "fullLocation": "Bengaluru, Karnataka, India"
+        },
+        "industry": {
+          "id": "financial_services",
+          "label": "Financial Services"
+        },
+        "department": {},
+        "function": {
+          "id": "other",
+          "label": "Other"
+        },
+        "typeOfEmployment": {
+          "id": "permanent",
+          "label": "Full-time"
+        },
+        "experienceLevel": {
+          "id": "mid_senior_level",
+          "label": "Mid-Senior Level"
+        },
+        "customField": [
+          {
+            "fieldId": "6a7d92cd2e46562183ed41eb",
+            "fieldLabel": "Department Name",
+            "valueId": "15328464",
+            "valueLabel": "Compliance"
+          },
+          {
+            "fieldId": "6a4b901006502ff21e0f612d",
+            "fieldLabel": "Brands",
+            "valueId": "default",
+            "valueLabel": "PHONEPE LIMITED"
+          },
+          {
+            "fieldId": "COUNTRY",
+            "fieldLabel": "Country/Region",
+            "valueId": "in",
+            "valueLabel": "India"
+          }
+        ],
+        "visibility": "PUBLIC",
+        "ref": "https://api.smartrecruiters.com/v1/companies/PHONEPELIMITED/postings/1000000000008540",
+        "language": {
+          "code": "en",
+          "label": "English",
+          "labelNative": "English (US)"
+        }
+      }
+    ]
+  },
+  "detail": {
+    "id": "1000000000003993",
+    "name": "Data Scientist (3-5 years)",
+    "uuid": "4436c778-e800-43a8-859b-5956ee47f774",
+    "jobId": "ca5396e0-94e0-4e18-a4c7-2d5542567002",
+    "jobAdId": "a5286961-6146-4976-8509-7094a8dc3d7e",
+    "defaultJobAd": true,
+    "refNumber": "REF70E",
+    "company": {
+      "name": "PHONEPE LIMITED",
+      "identifier": "PHONEPELIMITED"
+    },
+    "location": {
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "country": "in",
+      "address": "Office - 2, Floor 4,5,6,7, Wing A, Block A, Salarpuria Softzone, Serivce Road, Green Glen Layout,  Bellandur, Bangalore South, Bangalore, Karnataka - 560103",
+      "postalCode": "560103",
+      "remote": false,
+      "hybrid": false,
+      "fullLocation": "Bengaluru, Karnataka, India"
+    },
+    "customField": [
+      {
+        "fieldId": "6a4b901006502ff21e0f612d",
+        "fieldLabel": "Brands",
+        "valueId": "default",
+        "valueLabel": "PHONEPE LIMITED"
+      },
+      {
+        "fieldId": "COUNTRY",
+        "fieldLabel": "Country/Region",
+        "valueId": "in",
+        "valueLabel": "India"
+      },
+      {
+        "fieldId": "6a91428cf05cac6e4f43f174",
+        "fieldLabel": "Candidate Type",
+        "valueId": "e534f55a-4595-4188-a556-65d69d4b8931",
+        "valueLabel": "External"
+      },
+      {
+        "fieldId": "6a7d92cd2e46562183ed41eb",
+        "fieldLabel": "Department Name",
+        "valueId": "15328474",
+        "valueLabel": "Analytics"
+      }
+    ],
+    "releasedDate": "2026-10-13T05:23:46.022Z",
+    "creator": {
+      "name": "",
+      "avatarUrl": ""
+    },
+    "postingUrl": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003993-data-scientist-3-5-years-",
+    "applyUrl": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000003993-data-scientist-3-5-years-?oga=true",
+    "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/PHONEPELIMITED/publication/4436c778-e800-43a8-859b-5956ee47f774?dcr_ci=PHONEPELIMITED",
+    "jobAd": {
+      "sections": {
+        "companyDescription": {
+          "title": "Company Description",
+          "text": "<p>PhonePe Limited (Formerly PhonePe Private Limited) is a technology company that builds digital platforms for Payments, Digital Distribution Services and Financial Services. Headquartered in India, the PhonePe digital payments app was launched in 2016. As of April 2026, PhonePe has over 70 Crore life-till-date registered users and a digital payments acceptance network spread across over 5 Crore merchants. PhonePe’s products and services include Consumer Payments (including Digital Distribution Services), Merchant Payments, Lending and Insurance Distribution services, and New Platforms, which comprise Share.Market (stock broking and mutual funds distribution platform), and Indus Appstore (Android-based mobile app marketplace). Culture:</p><p>At PhonePe, we go the extra mile to make sure you can bring your best self to work, Everyday!. And that starts with creating the right environment for you. We empower people and trust them to do the right thing. Here, you own your work from start to finish, right from day one. PhonePe-rs solve complex problems and execute quickly; often building frameworks from scratch. If you’re excited by the idea of building platforms that touch millions, ideating with some of the best minds in the country and executing on your dreams with purpose and speed, join us!</p>"
+        },
+        "jobDescription": {
+          "title": "Job Description",
+          "text": "<p>PhonePe is seeking a highly analytical and driven Data Scientist to join our team. This role requires a minimum of one year of professional experience and a robust foundation in scalable machine learning implementations.</p><p>The successful candidate will play a pivotal role in designing and deploying sophisticated models that drive strategic business initiatives.&#xa0;</p><p><strong>Core Responsibilities</strong></p><ul><li><p>Model Development &amp; Deployment: Design, develop, and deploy scalable machine learning models across diverse environments, encompassing offline batch processing, real-time online systems, and edge computing architectures.</p></li><li><p>Advanced Analytics: Conduct rigorous analysis of complex, high-volume datasets to extract actionable insights and inform strategic business decisions.</p></li><li><p>Cross-Functional Collaboration: Partner with engineering, product, and business stakeholders to define core challenges and formulate robust, data-driven solutions.</p></li><li><p>Technical Communication: Synthesize and present complex quantitative findings, methodologies, and strategic recommendations to both technical and non-technical executive stakeholders.</p></li></ul>"
+        },
+        "qualifications": {
+          "title": "Qualifications",
+          "text": "<p><strong>Required Qualifications</strong></p><ul><li><p>Education: Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Applied Mathematics, or a closely related quantitative discipline.</p></li><li><p>Experience: A minimum of 3 to 5 years of professional experience in a Data Scientist capacity, with a track record of deploying machine learning algorithms into production environments.</p></li><li><p>Core Languages: Advanced proficiency in Python and SQL.</p></li><li><p>Analytical Foundations: Deep conceptual and practical understanding of traditional machine learning algorithms, statistical modeling, linear algebra, and probability theory.</p></li><li><p>Problem Solving: Exceptional analytical reasoning, with the ability to operate independently and navigate ambiguous data challenges.</p></li><li><p>Communication: Outstanding written and verbal communication skills, tailored to diverse professional audiences.</p></li></ul><p>&#xa0;</p><p><strong>Preferred Qualifications &amp; Technical Competencies</strong></p><p>Candidates possessing the following supplementary skills will be given strong consideration:</p><ul><li><p>Big Data &amp; Distributed Computing: Deep knowledge and practical experience with PySpark and other big data processing frameworks.</p></li><li><p>Deep Learning: Proficiency leveraging neural network frameworks such as TensorFlow or PyTorch.</p></li><li><p>Computer Vision: Working knowledge of Computer Vision concepts and algorithms.</p></li><li><p>MLOps &amp; Infrastructure: Familiarity with model lifecycle management tools (e.g., MLflow) and modern database architectures.</p></li><li><p>Programming &amp; Tools: Foundational knowledge of Java and experience with version control systems (Git).</p></li></ul>"
+        },
+        "additionalInformation": {
+          "title": "Additional Information",
+          "text": "<p>PhonePe Full Time Employee Benefits (Not applicable for Intern or Contract Roles)</p><p>Insurance Benefits - Medical Insurance, Critical Illness Insurance, Accidental Insurance, Life Insurance Wellness Program - Employee Assistance Program, Onsite Medical Center, Emergency Support System Parental Support - Maternity Benefit, Paternity Benefit Program, Adoption Assistance Program, Day-care Support Program Mobility Benefits - Relocation benefits, Transfer Support Policy, Travel Policy Retirement Benefits - Employee PF Contribution, Flexible PF Contribution, Gratuity, NPS, Leave Encashment Other Benefits - Higher Education Assistance, Car Lease, Salary Advance Policy</p><p>Our inclusive culture promotes individual expression, creativity, innovation, and achievement and in turn helps us better understand and serve our customers. We see ourselves as a place for intellectual curiosity, ideas and debates, where diverse perspectives lead to deeper understanding and better quality results. PhonePe is an equal opportunity employer and is committed to treating all its employees and job applicants equally; regardless of gender, sexual preference, religion, race, color or disability. If you have a disability or special need that requires assistance or reasonable accommodation, during the application and hiring process, including support for the interview or onboarding process, <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSc-ETchy2LsQ_DjlNXOUcGfI182DnA533YZTLfVw5TkJH-Stw/viewform\" rel=\"noopener noreferrer\">please fill out this form. </a></p><p>Read more about PhonePe on our<a href=\"https://www.phonepe.com/blog/\" rel=\"noopener noreferrer\"> blog</a>.</p><p><a href=\"https://www.phonepe.com/blog/life-at-phonepe/\" rel=\"noopener noreferrer\">Life at PhonePe</a></p><p><a href=\"https://www.phonepe.com/press/\" rel=\"noopener noreferrer\">PhonePe in the news</a></p>"
+        }
+      }
+    },
+    "active": true,
+    "visibility": "PUBLIC",
+    "industry": {
+      "id": "computer_software",
+      "label": "Computer Software"
+    },
+    "function": {
+      "id": "information_technology",
+      "label": "Information Technology"
+    },
+    "experienceLevel": {
+      "id": "associate",
+      "label": "Associate"
+    },
+    "typeOfEmployment": {
+      "id": "permanent",
+      "label": "Full-time"
+    },
+    "language": {
+      "code": "en",
+      "label": "English",
+      "labelNative": "English (US)"
+    }
+  }
+}

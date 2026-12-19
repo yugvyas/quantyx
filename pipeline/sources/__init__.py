@@ -12,6 +12,7 @@ from pipeline.sources.base import (
 )
 from pipeline.sources.greenhouse import GreenhouseSource
 from pipeline.sources.lever import LeverSource
+from pipeline.sources.smartrecruiters import SmartRecruitersSource
 
 __all__ = [
     "AdzunaSource",
@@ -20,6 +21,7 @@ __all__ = [
     "FetchResult",
     "GreenhouseSource",
     "LeverSource",
+    "SmartRecruitersSource",
     "SourceAdapter",
     "build_client",
     "gather_bounded",

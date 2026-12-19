@@ -14,7 +14,7 @@ models:
         tests:
           - not_null
           - accepted_values:
-              values: ["adzuna", "greenhouse", "lever", "ashby"]
+              values: ["adzuna", "greenhouse", "lever", "ashby", "smartrecruiters"]
       - name: title
         tests: [not_null]
       - name: first_seen_date
@@ -31,7 +31,7 @@ models:
       - name: source
         tests:
           - accepted_values:
-              values: ["adzuna", "greenhouse", "lever", "ashby"]
+              values: ["adzuna", "greenhouse", "lever", "ashby", "smartrecruiters"]
 
   - name: int_postings_lifespan
     description: One row per posting with first/last sighting and days_open.
@@ -60,7 +60,7 @@ models:
         tests:
           - not_null
           - accepted_values:
-              values: ["adzuna", "greenhouse", "lever", "ashby"]
+              values: ["adzuna", "greenhouse", "lever", "ashby", "smartrecruiters"]
       - name: seniority
         tests:
           - not_null

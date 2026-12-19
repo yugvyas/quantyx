@@ -105,7 +105,7 @@ seen failing is not evidence of anything.
 
 ## Sources
 
-All four are official APIs used as intended. Nothing here scrapes a site whose
+All five are official APIs used as intended. Nothing here scrapes a site whose
 `robots.txt` disallows it.
 
 | Source | Auth | Coverage |
@@ -114,8 +114,9 @@ All four are official APIs used as intended. Nothing here scrapes a site whose
 | [Greenhouse](https://developers.greenhouse.io/job-board.html) | none | Per-company boards |
 | [Lever](https://api.lever.co) | none | Per-company boards |
 | [Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api) | none | Per-company boards, structured pay |
+| [SmartRecruiters](https://developers.smartrecruiters.com/docs/posting-api) | none | Per-company boards (PhonePe) |
 
-The three ATS sources are driven by `registry/companies.csv`, a curated list of
+The four ATS sources are driven by `registry/companies.csv`, a curated list of
 company job boards. Every entry in it has been verified to resolve;
 `registry/candidates.csv` keeps the full discovery list including dead ones, so
 the search can be re-run and widened.
