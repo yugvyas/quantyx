@@ -1,7 +1,7 @@
 """The shared contract every source normalizes into.
 
-Four upstream APIs (Adzuna, Greenhouse, Lever, Ashby) return four very
-different shapes. Everything downstream of this module — storage, dbt, the
+Five upstream APIs (Adzuna, Greenhouse, Lever, Ashby, SmartRecruiters)
+return five very different shapes. Everything downstream of this module — storage, dbt, the
 dashboard — only ever sees a `Posting`.
 """
 
@@ -20,6 +20,7 @@ class Source(StrEnum):
     GREENHOUSE = "greenhouse"
     LEVER = "lever"
     ASHBY = "ashby"
+    SMARTRECRUITERS = "smartrecruiters"
 
 
 class CompPeriod(StrEnum):

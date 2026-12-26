@@ -38,5 +38,11 @@ def ashby_payload():
 
 
 @pytest.fixture
+def smartrecruiters_payload():
+    """`list` is one page of the postings endpoint; `detail` one posting."""
+    return load_fixture("smartrecruiters_sample.json")
+
+
+@pytest.fixture
 def company():
     return CompanyRef(company="Acme Data", ats="greenhouse", slug="acme", hq_country="IN")

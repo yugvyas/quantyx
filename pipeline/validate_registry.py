@@ -21,7 +21,7 @@ from pathlib import Path
 import httpx
 
 from pipeline.registry import CompanyRef, load_registry
-from pipeline.sources import ashby, greenhouse, lever
+from pipeline.sources import ashby, greenhouse, lever, smartrecruiters
 from pipeline.sources.base import build_client, gather_bounded, get_json
 
 log = logging.getLogger("validate_registry")
@@ -49,6 +49,11 @@ async def check(client: httpx.AsyncClient, ref: CompanyRef) -> CheckResult:
         "greenhouse": (f"{greenhouse.API_BASE}/{ref.slug}/jobs", {"content": "false"}),
         "lever": (f"{lever.API_BASE}/{ref.slug}", {"mode": "json"}),
         "ashby": (f"{ashby.API_BASE}/{ref.slug}", {}),
+        # limit=1: `totalFound` carries the count, no need to page the board.
+        "smartrecruiters": (
+            f"{smartrecruiters.API_BASE}/{ref.slug}/postings",
+            {"limit": "1"},
+        ),
     }
     url, params = endpoints[ref.ats]
 
@@ -62,10 +67,20 @@ async def check(client: httpx.AsyncClient, ref: CompanyRef) -> CheckResult:
 
     if isinstance(payload, list):
         count = len(payload)
+    elif isinstance(payload, dict) and "totalFound" in payload:
+        count = int(payload.get("totalFound") or 0)
     elif isinstance(payload, dict):
         count = len(payload.get("jobs") or [])
     else:
         return CheckResult(ref, STATUS_ERROR, detail="unexpected payload shape")
+
+    # SmartRecruiters answers 200 with an empty list for an identifier that
+    # does not exist, so an empty board there cannot be told apart from a
+    # typo. Report it as missing rather than as a healthy board.
+    if ref.ats == "smartrecruiters" and count == 0:
+        return CheckResult(
+            ref, STATUS_MISSING, detail="0 postings (unknown ids also return 0)"
+        )
 
     return CheckResult(ref, STATUS_OK, job_count=count)
 
