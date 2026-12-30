@@ -12,24 +12,24 @@ the dashboard can be recomputed by anyone who clones it.
 
 <!-- STATS:START -->
 
-**13,089** unique postings · **152,909** total observations · **146** days of history · **2,438** companies · **4** sources
+**13,133** unique postings · **153,826** total observations · **147** days of history · **2,445** companies · **4** sources
 
 | Metric | Value |
 | --- | --- |
-| Unique postings | 13,089 |
-| Total observations | 152,909 |
-| Days of history | 146 |
-| Date range | 2026-08-03 → 2026-12-29 |
-| Currently open | 920 |
-| Companies tracked | 2,438 |
-| Skill tags applied | 32,632 |
+| Unique postings | 13,133 |
+| Total observations | 153,826 |
+| Days of history | 147 |
+| Date range | 2026-08-03 → 2026-12-30 |
+| Currently open | 917 |
+| Companies tracked | 2,445 |
+| Skill tags applied | 32,732 |
 | Distinct skills seen | 109 |
-| India-located postings | 11,610 |
-| Remote postings | 920 |
-| With advertised pay | 1,044 |
-| Intern / new-grad / junior | 417 |
+| India-located postings | 11,651 |
+| Remote postings | 922 |
+| With advertised pay | 1,048 |
+| Intern / new-grad / junior | 421 |
 
-_Regenerated automatically on every pipeline run (last: 2026-12-29)._
+_Regenerated automatically on every pipeline run (last: 2026-12-30)._
 
 <!-- STATS:END -->
 
